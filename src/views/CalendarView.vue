@@ -139,7 +139,7 @@ const formattedDate = computed(() => {
       />
 
       <div v-if="isCurrentMonth" class="relative mt-3 pt-3 border-t border-rose-100 dark:border-gray-800">
-        <div class="flex gap-3 text-xs text-gray-500 dark:text-gray-400">
+        <div class="flex flex-wrap gap-x-3 gap-y-1 text-xs text-gray-500 dark:text-gray-400">
           <button class="flex items-center gap-1 relative active:scale-95 transition-transform" @click="toggleTooltip('period')">
             <span class="w-2 h-2 rounded-full bg-rose-400"></span> Месячные
             <span class="ml-0.5 text-[10px] text-rose-400">ⓘ</span>

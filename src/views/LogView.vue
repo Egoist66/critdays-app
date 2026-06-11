@@ -17,6 +17,10 @@ const {
 } = useDayLog()
 
 function handleSave() {
+  if (!dateStr.value) {
+    show('Выберите дату', 'error')
+    return
+  }
   save()
   show('Запись за ' + new Date(dateStr.value + 'T12:00:00').toLocaleDateString('ru-RU', { day: 'numeric', month: 'short' }) + ' сохранена')
 }
@@ -31,6 +35,7 @@ function handleSave() {
       <input
         type="date"
         v-model="dateStr"
+        required
         class="w-full px-4 py-2.5 bg-white dark:bg-gray-900 border border-rose-200 dark:border-gray-700 rounded-xl text-sm text-gray-800 dark:text-gray-200 focus:outline-none focus:ring-2 focus:ring-rose-400"
       />
       <p class="text-xs text-gray-400 mt-1 capitalize">{{ dateLabel }}</p>

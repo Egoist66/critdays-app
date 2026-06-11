@@ -75,6 +75,8 @@ async function submit() {
             <input
               v-model="username"
               placeholder="Введите имя"
+              required
+              minlength="1"
               class="w-full px-3.5 py-2.5 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl text-sm text-gray-800 dark:text-gray-200 outline-none focus:border-rose-400 dark:focus:border-rose-500 focus:bg-white dark:focus:bg-gray-800 transition-all"
             />
           </div>
@@ -85,6 +87,7 @@ async function submit() {
               v-model="password"
               type="password"
               placeholder="········"
+              required
               class="w-full px-3.5 py-2.5 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl text-sm text-gray-800 dark:text-gray-200 outline-none focus:border-rose-400 dark:focus:border-rose-500 focus:bg-white dark:focus:bg-gray-800 transition-all"
             />
           </div>
@@ -95,6 +98,7 @@ async function submit() {
               v-model="confirm"
               type="password"
               placeholder="········"
+              required
               class="w-full px-3.5 py-2.5 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl text-sm text-gray-800 dark:text-gray-200 outline-none focus:border-rose-400 dark:focus:border-rose-500 focus:bg-white dark:focus:bg-gray-800 transition-all"
             />
           </div>
